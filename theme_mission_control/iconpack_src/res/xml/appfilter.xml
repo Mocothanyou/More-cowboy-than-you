@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <item component="ComponentInfo{com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity}" drawable="telephone"/>
+  <item component="ComponentInfo{com.samsung.android.app.telephonyui/com.samsung.android.app.telephonyui.phoneui.PhoneActivity}" drawable="telephone"/>
+  <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="telephone"/>
+  <item component="ComponentInfo{com.sec.android.app.camera/com.sec.android.app.camera.Camera}" drawable="appareil_photo"/>
+  <item component="ComponentInfo{com.spotify.music/com.spotify.music.MainActivity}" drawable="musique"/>
+  <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="messages"/>
+  <item component="ComponentInfo{com.whatsapp/com.whatsapp.home.ui.HomeActivity}" drawable="messages"/>
+  <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="assistant"/>
+</resources>
