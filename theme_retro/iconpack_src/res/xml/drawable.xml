@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><version>1</version><category title="Retro 98"/>
+<item drawable="telephone"/><item drawable="appareil_photo"/><item drawable="musique"/><item drawable="messages"/><item drawable="assistant"/>
+</resources>
