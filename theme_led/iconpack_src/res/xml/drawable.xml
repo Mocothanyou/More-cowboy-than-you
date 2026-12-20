@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><version>1</version><category title="Points LED"/>
+<item drawable="telephone"/>
+<item drawable="appareil_photo"/>
+<item drawable="musique"/>
+<item drawable="whatsapp"/>
+<item drawable="chatgpt"/>
+<item drawable="sms"/>
+<item drawable="parametres"/>
+<item drawable="chrome"/>
+<item drawable="gmail"/>
+<item drawable="maps"/>
+<item drawable="youtube"/>
+<item drawable="drive"/>
+<item drawable="meet"/>
+<item drawable="photos"/>
+<item drawable="horloge"/>
+<item drawable="meteo"/>
+<item drawable="google"/>
+<item drawable="calendrier"/>
+<item drawable="store"/>
+<item drawable="instagram"/>
+<item drawable="shazam"/>
+<item drawable="contacts"/>
+<item drawable="calculatrice"/>
+<item drawable="notes"/>
+<item drawable="fichiers"/>
+<item drawable="banque"/>
+<item drawable="bourse"/>
+<item drawable="dictaphone"/>
+<item drawable="sante"/>
+</resources>
