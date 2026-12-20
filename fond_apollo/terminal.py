@@ -8,10 +8,13 @@ bg=Image.eval(bg,lambda v:int(v*0.9))
 BX0,BY0,BX1,BY1=96,690,1236,2444     # boîtier
 SX0,SY0,SX1,SY1=128,722,1204,2412    # écran
 SS=2
+ALPHA=int(255*0.44)  # opacité du verre
 def S(*v): return [int(x*SS) for x in v]
 # ombre portée du boîtier
 sh=Image.new("L",(W,H),0); ImageDraw.Draw(sh).rounded_rectangle([BX0+10,BY0+18,BX1+10,BY1+26],40,fill=190)
 sh=sh.filter(ImageFilter.GaussianBlur(28)); bg=Image.composite(Image.new("RGB",(W,H),(0,0,0)),bg,sh)
+fm=Image.new('L',(W,H),0); ImageDraw.Draw(fm).rounded_rectangle([SX0,SY0,SX1,SY1],24,fill=255)
+bg=Image.composite(bg.filter(ImageFilter.GaussianBlur(6)),bg,fm)
 # --- boîtier peint (couleur des consoles), avec biseau
 L=Image.new("RGBA",(W*SS,H*SS),(0,0,0,0)); d=ImageDraw.Draw(L)
 d.rounded_rectangle(S(BX0,BY0,BX1,BY1),40*SS,fill=(118,128,120,255))
@@ -22,15 +25,16 @@ for x,y in ((BX0+18,BY0+18),(BX1-18,BY0+18),(BX0+18,BY1-18),(BX1-18,BY1-18)):
     d.ellipse(S(x-8,y-8,x+8,y+8),fill=(88,95,90,255),outline=(170,178,170,255),width=2*SS)
     d.line(S(x-5,y+3,x+5,y-3),fill=(55,60,57,255),width=2*SS)
 # écran : verre sombre
-d.rounded_rectangle(S(SX0-4,SY0-4,SX1+4,SY1+4),28*SS,fill=(40,44,41,255))
-d.rounded_rectangle(S(SX0,SY0,SX1,SY1),24*SS,fill=(7,10,9,255))
+d.rounded_rectangle(S(SX0-4,SY0-4,SX1+4,SY1+4),28*SS,fill=(0,0,0,0),outline=(40,44,41,255),width=5*SS)
+d.rounded_rectangle(S(SX0,SY0,SX1,SY1),24*SS,fill=(0,0,0,0))
+d.rounded_rectangle(S(SX0,SY0,SX1,SY1),24*SS,fill=(6,9,8,ALPHA))
 L=L.resize((W,H),Image.LANCZOS)
 # texture du verre : lignes de balayage + trame de points ambre très discrète + lueur interne
 scr=np.zeros((H,W,4),np.float32)
 yy,xx=np.mgrid[0:H,0:W]
 inside=(xx>=SX0)&(xx<=SX1)&(yy>=SY0)&(yy<=SY1)
 scan=((yy%4)==0)&inside
-scr[scan]=[0,0,0,0.55]
+scr[scan]=[0,0,0,0.35]
 dots=((yy%24)==12)&((xx%24)==12)&inside
 scr[dots]=[255,150,50,0.10]
 sc=Image.fromarray((scr*[1,1,1,255]).astype(np.uint8),"RGBA")
@@ -41,7 +45,7 @@ g=g.filter(ImageFilter.GaussianBlur(160)); glow=Image.new("RGBA",(W,H),(255,140,
 m=Image.new("L",(W,H),0); ImageDraw.Draw(m).rounded_rectangle([SX0,SY0,SX1,SY1],24,fill=255)
 glow.putalpha(ImageChops.multiply(g,m)); L=Image.alpha_composite(L,glow)
 # vignette du tube (bords plus sombres)
-v=Image.new("L",(W,H),0); ImageDraw.Draw(v).rounded_rectangle([SX0,SY0,SX1,SY1],24,fill=150)
+v=Image.new("L",(W,H),0); ImageDraw.Draw(v).rounded_rectangle([SX0,SY0,SX1,SY1],24,fill=110)
 ImageDraw.Draw(v).rounded_rectangle([SX0+40,SY0+40,SX1-40,SY1-40],40,fill=0)
 v=ImageChops.multiply(v.filter(ImageFilter.GaussianBlur(30)),m); vi=Image.new("RGBA",(W,H),(0,0,0,0)); vi.putalpha(v)
 L=Image.alpha_composite(L,vi)
