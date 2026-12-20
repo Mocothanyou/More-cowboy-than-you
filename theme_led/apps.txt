@@ -1,0 +1,161 @@
+Agenda | com.google.android.calendar/com.android.calendar.AllInOneActivity
+AGOV Access | ch.agov.accessapp/ch.agov.access.MainActivity
+Airbnb | com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity
+anibis | ch.anibis.anibis/ch.tutti.ui.activity.StartActivity
+Appareil photo | com.sec.android.app.camera/com.sec.android.app.camera.Camera
+Arlo Secure | com.arlo.app/com.arlo.app.main.MainActivity
+Assura | com.assura.myassura/com.assura.myassura.MainActivity
+Astuces | com.samsung.android.app.tips/com.samsung.android.app.tips.TipsMainActivity
+Atelier | org.chromium.webapk.a01f2e1ceb5a2e3c3_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity
+Authenticator | com.azure.authenticator/com.azure.authenticator.ui.LaunchActivity
+AutoCAD | com.autodesk.autocadws/com.autodesk.autocadws.ui.RootActivity
+Bixby | com.samsung.android.bixby.agent/com.samsung.android.bixby.assistanthome.AssistantHomeLauncherActivity
+BlueSecur | eu.hoermann.ast.bluesecur/eu.hoermann.ast.bluesecur.ApplianceListActivity
+Blur Photo | com.kitegames.blur.photo/com.kitegamesstudio.blurphoto2.ui.activities.SplashActivity
+Browser | com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity
+Calculatrice | com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator
+Calendrier | com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity
+Camera Assistant | com.samsung.android.app.cameraassistant/com.samsung.android.app.cameraassistant.MainActivity
+Canva | com.canva.editor/com.canva.app.editor.splash.SplashActivity
+ChatGPT | com.openai.chatgpt/com.openai.chatgpt.MainActivity
+Chrome | com.android.chrome/com.google.android.apps.chrome.Main
+Claude | com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity
+Cloud | com.samsung.android.scloud/com.samsung.android.scloud.app.ui.splash.launcher
+Contacts | com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity
+debiX+ | com.sixgroup.debixplus/com.netcetera.sxb.app.features.branding.LauncherBrand_ee492331_4014_4a6f_e053_1010980ab00a
+Discord | com.discord/com.discord.main.MainDefault
+Docs | com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity
+Dott | com.ridedott.rider/com.ridedott.rider.MainActivity
+Drive | com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity
+DS file | com.synology.DSfile/com.synology.DSfile.Splash
+E-Banking | ch.raiffeisen.android/ch.raiffeisen.android.launcher_b3fabdb68885abe4afc447a4fe46c4ad37a1b233cfc5fa61e696f5712abca80f
+Edge | com.microsoft.emmx/com.microsoft.ruby.Main
+ElevenLabs | io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity
+Endless Paper | com.druidarun.endlesspaper/com.druidarun.endlesspaper.MainActivity
+Enregistreur vocal | com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity
+ESTA | gov.dhs.cbp.esta/gov.dhs.cbp.esta.MainActivity
+Expert RAW | com.samsung.android.app.galaxyraw/com.samsung.android.app.galaxyraw.GalaxyRaw
+Facebook | com.facebook.katana/com.facebook.katana.LoginActivity
+Find | com.samsung.android.app.find/com.samsung.android.app.find.MainActivity
+Firefox | org.mozilla.firefox/org.mozilla.firefox.App
+Fish Audio | ai.hanabi.fishaudio/ai.hanabi.fishaudio.MainActivity
+Ford | com.ford.fordpass/com.ford.home.views.HomeActivity
+Freepik | com.freepikcompany.freepik/com.freepikcompany.freepik.features.login.presentation.ui.SessionActivity
+Galaxus | com.galaxusapp/ch.digitecgalaxus.app.main.presentation.MainActivity
+Galerie | com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity
+Gaming Hub | com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.app.MainActivity
+Gemini | com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity
+GeoGuessr | com.geoguessr.app/com.geoguessr.app.ui.StartActivity
+Global Goals | com.samsung.sree/com.samsung.sree.ui.MainActivity
+Gmail | com.google.android.gm/com.google.android.gm.ConversationListActivityGmail
+Google Earth | com.google.earth/com.google.android.apps.earth.flutter.EarthFlutterActivity
+Google One | com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity
+Google | com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity
+Google Actualités | com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity
+Google TV | com.google.android.videos/com.google.android.videos.GoogleTvEntryPoint
+Grok | ai.x.grok/ai.x.grok.main.GrokActivity
+GuitarTuna | com.ovelin.guitartuna/com.yousician.yousiciannative.GuitarTunaActivity
+HBO Max | com.wbd.stream/com.wbd.fuse.appcore.FuseActivity
+Health | com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity
+Hevy | com.hevy/com.hevy.MainActivity
+Home | com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity
+Horloge | com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage
+Inpreview | io.onelightapps.inpreview/io.onelightapps.inpreview.root.presentation.view.activity.RootActivity
+Instagram | com.instagram.android/com.instagram.android.activity.MainTabActivity
+KEXP | org.kexp.android/org.kexp.android.MainActivity
+LED Icons | com.moco.ledicons/com.moco.ledicons.ThemeActivity
+Lime | com.limebike/com.limebike.launcher.LauncherActivity
+LinkedIn | com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault
+M365 Copilot | com.microsoft.office.officehubrow/com.microsoft.office.officesuite.OfficeSuiteActivity
+Make it Meme | dev.prealpha.makeitmeme/dev.prealpha.makeitmeme.MainActivity
+Maps | com.google.android.apps.maps/com.google.android.maps.MapsActivity
+MEATER | com.apptionlabs.meater_app/com.apptionlabs.meater_app.qsg.ui.base.QSGActivity
+Meet | com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity
+Members | com.samsung.android.voc/com.samsung.android.voc.LauncherActivity
+Mes fichiers | com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity
+Messages | com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity
+Messenger | com.facebook.orca/com.facebook.orca.auth.StartScreenActivity
+MeteoSwiss | ch.admin.meteoswiss/ch.admin.meteoswiss.MainActivity
+Miamz | org.chromium.webapk.aeebb88051c2d5a02_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity
+Mini Piano Lite | umito.android.minipiano/umito.android.shared.minipiano.splashscreen.SplashScreenActivity
+MISSION CTRL | org.chromium.webapk.a7394c93f23705987_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity
+Mobile CFF | ch.sbb.mobile.android.b2c/ch.sbb.mobile.android.vnext.splashscreen.SplashScreenActivity
+Muse | com.facebook.aura/com.facebook.aura.main.AuraMainActivity
+MusicLab | musiclab.suno.udio.ai/musiclab.suno.udio.ai.MainActivity
+My Swisscom | com.swisscom.myswisscom/com.swisscom.myswisscom.pager.OnboardingActivity
+Météo | com.sec.android.daemonapp/com.samsung.android.weather.app.AppLauncherActivity
+net+ | com.android.stk/com.android.stk.StkLauncherActivity
+Netflix | com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity
+News | com.samsung.android.app.spage/com.samsung.android.app.spage.main.LauncherActivity
+Niagara Launcher | bitpit.launcher/bitpit.launcher.ui.HomeActivity
+NordVPN | com.nordvpn.android/com.nordvpn.android.mobile.MainActivity
+Notes Keep | com.google.android.keep/com.google.android.keep.activities.BrowseActivity
+Notes | com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity
+Odoo | com.odoo.mobile/com.odoo.mobile.accounts.manager.ChoiceAccountsActivity
+one | ch.viseca.visecaone/com.netcetera.visecaone.android.feature.branding.alias_activities.RaiffeisenBankAliasActivity
+OneDrive | com.microsoft.skydrive/com.microsoft.skydrive.MainActivity
+Outlook | com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity
+Paramètres | com.android.settings/com.android.settings.Settings
+Parkingpay | ch.parkingcard.customer/ch.parkingcard.customer.MainActivity
+ParkMobile | net.sharewire.parkmobilev2/net.easypark.android.mvp.splash.SplashActivity
+PayPal | com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity
+PDF to JPG Converter | com.ashaquavision.pdftoimage.pdftojpg.converter/com.ashaquavision.pdftoimage.pdftojpg.converter.SplashActivity
+PENUP | com.sec.penup/com.sec.penup.ui.SplashActivity
+Perplexity | ai.perplexity.app.android/ai.perplexity.app.android.ui.main.MainActivity
+Petit BamBou | com.petitbambou/com.petitbambou.navigation.ActivityHomeSpace
+Photos | com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity
+PimPay | com.pimpay.mobile/com.example.pimpay_mobile_app.MainActivity
+Pinterest | com.pinterest/com.pinterest.activity.PinterestActivity
+Planificateur | com.microsoft.planner/com.microsoft.planner.login.ConnectActivity
+Play Livres | com.google.android.apps.books/com.google.android.apps.books.app.BooksActivity
+Play Store | com.android.vending/com.android.vending.AssetBrowserActivity
+PodsBattery | com.yugongkeji.podstool/com.shufeng.podstool.view.splash.SplashActivity
+PREQUEL | com.prequel.app/com.prequel.app.DefaultIconAlias
+Quitzilla | com.despdev.quitzilla/com.despdev.quitzilla.activities.ActivityLauncher
+Raiffeisen TWINT | ch.raiffeisen.twint/ch.twint.payment.ui.activities.start.StartActivity
+RAR | com.rarlab.rar/com.rarlab.rar.MainActivity
+Reminder | com.samsung.android.app.reminder/com.samsung.android.app.reminder.ui.LaunchMainActivity
+Reverb | com.reverb.app/com.reverb.app.feature.root.BrowseActivity
+Revolut | com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity
+Robotaxi | com.tesla.riders/com.teslamotors.TeslaApp.MainActivity
+Saily | com.saily.android/com.saily.android.mainActivity.MainActivity
+Samsung Pass | com.samsung.android.samsungpass/com.samsung.android.samsungpass.launcher.EntryLauncher
+Samsung Shop | com.samsung.ecomm.global.gbr/com.samsung.ecomm.global.shop_app.MainActivity
+SCRL | com.appostrophe.scrl/com.appostrophe.scrl.MainActivity
+Shazam | com.shazam.android/com.shazam.android.activities.SplashActivity
+Shop | com.shopify.arrive/com.shopify.arrive.MainActivity
+Smart Switch | com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity
+SmartThings | com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity
+Sonos | com.sonos.acr2/com.sonos.passport.ui.launcheractivity.LauncherActivity
+Spotify | com.spotify.music/com.spotify.music.MainActivity
+Store | com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity
+Strava | com.strava/com.strava.SplashActivity
+Studio création | com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity
+Studio | com.sec.android.app.vepreload/com.sec.android.app.vepreload.singleedit.activity.ProjectShortcutActivity
+Suunto | com.stt.android.suunto/com.stt.android.launcher.ProxyActivity
+SwissTransfer | com.infomaniak.swisstransfer/com.infomaniak.swisstransfer.ui.LaunchActivity
+Tabs | com.ultimateguitar.tabs/com.ultimateguitar.ugpro.UGMainActivity
+Temu | com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity
+Thomann | de.thomann/de.thomann.MainActivity
+To Do | com.microsoft.todos/com.microsoft.todos.ui.LaunchActivity
+Traduction | com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity
+tricount | com.tribab.tricount.android/com.bunq.tricount.android.ui.activity.LoadingTricountStartupInfoActivity
+Tripo AI | ai.holymolly.tripo3daimodel/ai.vast.tripo.MainActivity
+Try Galaxy | org.chromium.webapk.a41d209130327a1bb_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity
+TV | com.samsung.android.tvplus/com.samsung.android.tvplus.MainActivity
+Téléphone | com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity
+Uber Eats | com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity
+Uber | com.ubercab/com.ubercab.presidio.app.core.root.RootActivity
+UBS Banking | com.ubs.swidKXJ.android/com.ubs.swidKXJ.mobilebanking.shared.activity.ApplicationActivity
+Vitres C | org.chromium.webapk.a60dcca147cc9cc72_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity
+Vitres C | org.chromium.webapk.a853020ec2171dca0_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity
+VivaVidéo | com.quvideo.xiaoying/com.quvideo.xiaoying.app.splash.SplashActivity
+Wallet | com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity
+WAZA-AIR | jp.co.roland.boss_waza_air_editor/jp.co.roland.quattro.MainActivity
+Waze | com.waze/com.waze.FreeMapAppActivity
+Wearable | com.samsung.android.app.watchmanager/com.samsung.android.app.watchmanager.setupwizard.SetupWizardWelcomeActivity
+WeNeed | ch.coop.android.app.shoppinglist/ch.coop.android.app.shoppinglist.ui.MainActivity
+WhatsApp | com.whatsapp/com.whatsapp.Main
+Whicons | com.whicons.iconpack/com.whicons.iconpack.MainActivity
+YouTube | com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity
+Yuka | io.yuka.android/io.yuka.android.main.RootActivity
